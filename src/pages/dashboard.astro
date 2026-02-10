@@ -1,0 +1,9 @@
+---
+import Layout from "../layouts/Layout.astro";
+import DashboardView from "../components/DashboardView.vue";
+---
+
+<Layout>
+    <!-- Main Dashboard Component (Vue for interactivity) -->
+    <DashboardView client:only="vue" />
+</Layout>
